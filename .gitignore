@@ -1,0 +1,8 @@
+.terraform/
+# Ignore transient lock info files
+.terraform.tfstate.lock.info
+
+
+# .tfstate files (contains sensitive plain-text infrastructure data)
+*.tfstate
+*.tfstate.*
